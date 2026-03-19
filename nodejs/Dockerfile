@@ -1,4 +1,4 @@
 FROM node:18
-WORKDIR /nodejs
+WORKDIR /app
 COPY . .
-CMD ["node", "nodejs"]
+CMD ["node", "node.js"]
